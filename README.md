@@ -22,7 +22,7 @@
     └── notes/            Markdown 本体を置く場所
 ```
 
-各ツール（Kanpe / FlowDraft）は別リポジトリです。このリポジトリはトップページとノート置き場だけを持ちます。
+各ツール（FlowDraft / Kanpe / Mock Exam / Codex Pet Playground / Trace Memo / Food Catalog / Pose Board）は別リポジトリです。このリポジトリはトップページとノート置き場だけを持ちます。LPには、自作かつ一般公開して問題ないプロジェクトだけを掲載し、Forkや第三者作品をベースに持ち込んだものは公開リポジトリであっても作品一覧には含めません。未完成のものは完成作品と分けて扱います。
 
 ## 公開設定
 
